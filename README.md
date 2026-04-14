@@ -15,6 +15,7 @@ A Spring Boot REST API for managing personal tasks with JWT authentication. This
 - Request validation with field-level error messages
 - Environment-variable based configuration
 - Test profile using an in-memory H2 database
+- Swagger/OpenAPI documentation
 
 ## Tech Stack
 
@@ -69,6 +70,12 @@ Base URL:
 
 ```text
 http://localhost:8081
+```
+
+Swagger UI:
+
+```text
+http://localhost:8081/swagger-ui.html
 ```
 
 ## Run Tests
